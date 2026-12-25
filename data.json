@@ -8,18 +8,6 @@
       "revenue": {
         "daily": [
           {
-            "date": "2026-08-27",
-            "online": {
-              "swiggy": 5736.87,
-              "zomato": 8302.279999999999,
-              "ownly": 0.0
-            },
-            "dine_in": 17655.2,
-            "total": 31694.35,
-            "online_orders": 38,
-            "dine_in_orders": 54
-          },
-          {
             "date": "2026-08-28",
             "online": {
               "swiggy": 19800.359999999997,
@@ -155,7 +143,7 @@
             "date": "2026-09-08",
             "online": {
               "swiggy": 5457.380000000001,
-              "zomato": 8250.269999999999,
+              "zomato": 8250.27,
               "ownly": 0.0
             },
             "dine_in": 12481.0,
@@ -454,8 +442,8 @@
           {
             "date": "2026-10-03",
             "online": {
-              "swiggy": 8050.749999999999,
-              "zomato": 9368.930000000002,
+              "swiggy": 8050.75,
+              "zomato": 9368.93,
               "ownly": 0.0
             },
             "dine_in": 26582.309999999998,
@@ -671,11 +659,11 @@
             "date": "2026-10-21",
             "online": {
               "swiggy": 3109.01,
-              "zomato": 8249.69,
+              "zomato": 8249.689999999999,
               "ownly": 0.0
             },
             "dine_in": 7355.1,
-            "total": 18713.800000000003,
+            "total": 18713.8,
             "online_orders": 30,
             "dine_in_orders": 29
           },
@@ -803,7 +791,7 @@
             "date": "2026-11-01",
             "online": {
               "swiggy": 6689.540000000001,
-              "zomato": 10372.580000000002,
+              "zomato": 10372.58,
               "ownly": 0.0
             },
             "dine_in": 23479.07,
@@ -1394,8 +1382,8 @@
               "zomato": 13313.599999999999,
               "ownly": 0.0
             },
-            "dine_in": 26534.260000000002,
-            "total": 54743.79000000001,
+            "dine_in": 26534.259999999995,
+            "total": 54743.79,
             "online_orders": 70,
             "dine_in_orders": 81
           },
@@ -1446,21 +1434,33 @@
             "total": 50212.73999999999,
             "online_orders": 58,
             "dine_in_orders": 67
+          },
+          {
+            "date": "2026-12-25",
+            "online": {
+              "swiggy": 20895.949999999997,
+              "zomato": 21554.04,
+              "ownly": 1750.95
+            },
+            "dine_in": 52019.259999999995,
+            "total": 96220.19999999998,
+            "online_orders": 97,
+            "dine_in_orders": 142
           }
         ],
         "wtd": {
-          "online": 68300.45999999999,
-          "dine_in": 76655.87,
-          "total": 144956.33,
-          "online_orders": 178,
-          "dine_in_orders": 214
+          "online": 112501.4,
+          "dine_in": 128675.12999999999,
+          "total": 241176.52999999997,
+          "online_orders": 275,
+          "dine_in_orders": 356
         },
         "mtd": {
-          "online": 420135.30000000005,
-          "dine_in": 473314.49,
-          "total": 893449.79,
-          "online_orders": 1146,
-          "dine_in_orders": 1469
+          "online": 464336.24000000005,
+          "dine_in": 525333.75,
+          "total": 989669.99,
+          "online_orders": 1243,
+          "dine_in_orders": 1611
         }
       },
       "ops_computed": {
@@ -1494,13 +1494,6 @@
             "kpt_p80_minutes": 1.0
           },
           {
-            "date": "2026-09-05",
-            "platform": "Swiggy",
-            "order_count": 19,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 3.4
-          },
-          {
             "date": "2026-12-14",
             "platform": "Zomato",
             "order_count": 13,
@@ -1520,20 +1513,6 @@
             "order_count": 19,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 2.6
-          },
-          {
-            "date": "2026-11-24",
-            "platform": "Zomato",
-            "order_count": 20,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 2.0
-          },
-          {
-            "date": "2026-12-01",
-            "platform": "Swiggy",
-            "order_count": 15,
-            "cancelled_orders": 1,
-            "kpt_p80_minutes": 4.6
           },
           {
             "date": "2026-10-10",
@@ -1562,6 +1541,27 @@
             "order_count": 23,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-09-05",
+            "platform": "Swiggy",
+            "order_count": 19,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 3.4
+          },
+          {
+            "date": "2026-11-24",
+            "platform": "Zomato",
+            "order_count": 20,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 2.0
+          },
+          {
+            "date": "2026-12-01",
+            "platform": "Swiggy",
+            "order_count": 15,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 4.6
           },
           {
             "date": "2026-12-03",
@@ -2418,6 +2418,13 @@
             "kpt_p80_minutes": 1.0
           },
           {
+            "date": "2026-12-25",
+            "platform": "Zomato",
+            "order_count": 55,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 3.0
+          },
+          {
             "date": "2026-10-09",
             "platform": "Zomato",
             "order_count": 10,
@@ -2642,6 +2649,13 @@
             "kpt_p80_minutes": 4.0
           },
           {
+            "date": "2026-12-25",
+            "platform": "Swiggy",
+            "order_count": 38,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 3.0
+          },
+          {
             "date": "2026-11-13",
             "platform": "Zomato",
             "order_count": 25,
@@ -2745,13 +2759,6 @@
             "order_count": 20,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 1.2
-          },
-          {
-            "date": "2026-08-27",
-            "platform": "Zomato",
-            "order_count": 20,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 2.2
           },
           {
             "date": "2026-11-17",
@@ -3132,13 +3139,6 @@
             "kpt_p80_minutes": 1.2
           },
           {
-            "date": "2026-08-27",
-            "platform": "Swiggy",
-            "order_count": 18,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 1.6
-          },
-          {
             "date": "2026-08-29",
             "platform": "Zomato",
             "order_count": 23,
@@ -3155,18 +3155,6 @@
       "launch_date": "2026-07-02",
       "revenue": {
         "daily": [
-          {
-            "date": "2026-08-27",
-            "online": {
-              "swiggy": 1155.02,
-              "zomato": 4522.68,
-              "ownly": 0.0
-            },
-            "dine_in": 5717.77,
-            "total": 11395.470000000001,
-            "online_orders": 17,
-            "dine_in_orders": 26
-          },
           {
             "date": "2026-08-28",
             "online": {
@@ -3603,7 +3591,7 @@
             "date": "2026-10-03",
             "online": {
               "swiggy": 2069.04,
-              "zomato": 3344.29,
+              "zomato": 3344.2900000000004,
               "ownly": 0.0
             },
             "dine_in": 29484.95,
@@ -4542,7 +4530,7 @@
               "zomato": 7813.259999999998,
               "ownly": 0.0
             },
-            "dine_in": 28960.48,
+            "dine_in": 28960.479999999996,
             "total": 41475.28,
             "online_orders": 34,
             "dine_in_orders": 104
@@ -4594,21 +4582,33 @@
             "total": 43952.08999999999,
             "online_orders": 38,
             "dine_in_orders": 48
+          },
+          {
+            "date": "2026-12-25",
+            "online": {
+              "swiggy": 9845.380000000001,
+              "zomato": 11849.289999999999,
+              "ownly": 0.0
+            },
+            "dine_in": 27322.87999999999,
+            "total": 49017.54999999999,
+            "online_orders": 54,
+            "dine_in_orders": 114
           }
         ],
         "wtd": {
-          "online": 61888.619999999995,
-          "dine_in": 34877.59,
-          "total": 96766.20999999999,
-          "online_orders": 122,
-          "dine_in_orders": 162
+          "online": 83583.29,
+          "dine_in": 62200.46999999999,
+          "total": 145783.75999999998,
+          "online_orders": 176,
+          "dine_in_orders": 276
         },
         "mtd": {
-          "online": 231218.64,
-          "dine_in": 232148.34000000005,
-          "total": 463366.9800000001,
-          "online_orders": 607,
-          "dine_in_orders": 981
+          "online": 252913.31,
+          "dine_in": 259471.22000000003,
+          "total": 512384.53,
+          "online_orders": 661,
+          "dine_in_orders": 1095
         }
       },
       "ops_computed": {
@@ -4635,13 +4635,6 @@
             "kpt_p80_minutes": 8.0
           },
           {
-            "date": "2026-09-03",
-            "platform": "Swiggy",
-            "order_count": 2,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 0.8
-          },
-          {
             "date": "2026-12-18",
             "platform": "Swiggy",
             "order_count": 12,
@@ -4663,18 +4656,18 @@
             "kpt_p80_minutes": 2.2
           },
           {
-            "date": "2026-11-08",
+            "date": "2026-09-01",
             "platform": "Zomato",
-            "order_count": 4,
+            "order_count": 7,
             "cancelled_orders": 0,
-            "kpt_p80_minutes": 6.0
+            "kpt_p80_minutes": 7.4
           },
           {
-            "date": "2026-10-14",
+            "date": "2026-09-03",
             "platform": "Swiggy",
-            "order_count": 6,
+            "order_count": 2,
             "cancelled_orders": 0,
-            "kpt_p80_minutes": 1.0
+            "kpt_p80_minutes": 0.8
           },
           {
             "date": "2026-11-27",
@@ -4705,11 +4698,18 @@
             "kpt_p80_minutes": 5.8
           },
           {
-            "date": "2026-09-01",
+            "date": "2026-11-08",
             "platform": "Zomato",
-            "order_count": 7,
+            "order_count": 4,
             "cancelled_orders": 0,
-            "kpt_p80_minutes": 7.4
+            "kpt_p80_minutes": 6.0
+          },
+          {
+            "date": "2026-10-14",
+            "platform": "Swiggy",
+            "order_count": 6,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
           },
           {
             "date": "2026-10-16",
@@ -5566,13 +5566,6 @@
             "kpt_p80_minutes": 8.4
           },
           {
-            "date": "2026-08-27",
-            "platform": "Zomato",
-            "order_count": 12,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 8.0
-          },
-          {
             "date": "2026-10-03",
             "platform": "Zomato",
             "order_count": 10,
@@ -5839,13 +5832,6 @@
             "kpt_p80_minutes": 10.2
           },
           {
-            "date": "2026-08-27",
-            "platform": "Swiggy",
-            "order_count": 5,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 6.8
-          },
-          {
             "date": "2026-08-29",
             "platform": "Zomato",
             "order_count": 13,
@@ -5963,6 +5949,13 @@
             "order_count": 5,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 4.6
+          },
+          {
+            "date": "2026-12-25",
+            "platform": "Zomato",
+            "order_count": 30,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 4.2
           },
           {
             "date": "2026-09-12",
@@ -6273,6 +6266,13 @@
             "kpt_p80_minutes": 3.6
           },
           {
+            "date": "2026-12-25",
+            "platform": "Swiggy",
+            "order_count": 24,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 3.4
+          },
+          {
             "date": "2026-09-14",
             "platform": "Zomato",
             "order_count": 9,
@@ -6296,18 +6296,6 @@
       "launch_date": "2026-07-03",
       "revenue": {
         "daily": [
-          {
-            "date": "2026-08-27",
-            "online": {
-              "swiggy": 1812.35,
-              "zomato": 941.8699999999999,
-              "ownly": 0.0
-            },
-            "dine_in": 0.0,
-            "total": 2754.22,
-            "online_orders": 8,
-            "dine_in_orders": 0
-          },
           {
             "date": "2026-08-28",
             "online": {
@@ -6755,12 +6743,12 @@
           {
             "date": "2026-10-04",
             "online": {
-              "swiggy": 4177.06,
+              "swiggy": 4177.0599999999995,
               "zomato": 2618.29,
               "ownly": 0.0
             },
             "dine_in": 0.0,
-            "total": 6795.35,
+            "total": 6795.349999999999,
             "online_orders": 23,
             "dine_in_orders": 0
           },
@@ -6876,7 +6864,7 @@
             "date": "2026-10-14",
             "online": {
               "swiggy": 2405.0,
-              "zomato": 1752.6699999999998,
+              "zomato": 1752.67,
               "ownly": 0.0
             },
             "dine_in": 0.0,
@@ -7735,25 +7723,44 @@
             "total": 5026.51,
             "online_orders": 17,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-25",
+            "online": {
+              "swiggy": 4845.6900000000005,
+              "zomato": 4203.96,
+              "ownly": 0.0
+            },
+            "dine_in": 0.0,
+            "total": 9049.650000000001,
+            "online_orders": 24,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 21312.85,
+          "online": 30362.5,
           "dine_in": 0.0,
-          "total": 21312.85,
-          "online_orders": 64,
+          "total": 30362.5,
+          "online_orders": 88,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 102948.43999999999,
+          "online": 111998.09,
           "dine_in": 0.0,
-          "total": 102948.43999999999,
-          "online_orders": 350,
+          "total": 111998.09,
+          "online_orders": 374,
           "dine_in_orders": 0
         }
       },
       "ops_computed": {
         "daily": [
+          {
+            "date": "2026-12-18",
+            "platform": "Swiggy",
+            "order_count": 14,
+            "cancelled_orders": 2,
+            "kpt_p80_minutes": 10.0
+          },
           {
             "date": "2026-09-25",
             "platform": "Zomato",
@@ -7804,13 +7811,6 @@
             "kpt_p80_minutes": 3.0
           },
           {
-            "date": "2026-12-18",
-            "platform": "Swiggy",
-            "order_count": 14,
-            "cancelled_orders": 2,
-            "kpt_p80_minutes": 10.0
-          },
-          {
             "date": "2026-11-01",
             "platform": "Swiggy",
             "order_count": 8,
@@ -7844,13 +7844,6 @@
             "order_count": 4,
             "cancelled_orders": 1,
             "kpt_p80_minutes": 2.2
-          },
-          {
-            "date": "2026-08-27",
-            "platform": "Swiggy",
-            "order_count": 4,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 9.0
           },
           {
             "date": "2026-09-26",
@@ -8028,6 +8021,13 @@
             "kpt_p80_minutes": 1.0
           },
           {
+            "date": "2026-12-25",
+            "platform": "Swiggy",
+            "order_count": 13,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 6.0
+          },
+          {
             "date": "2026-10-10",
             "platform": "Swiggy",
             "order_count": 12,
@@ -8166,6 +8166,13 @@
             "order_count": 17,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 10.0
+          },
+          {
+            "date": "2026-12-25",
+            "platform": "Zomato",
+            "order_count": 13,
+            "cancelled_orders": 2,
+            "kpt_p80_minutes": 12.4
           },
           {
             "date": "2026-10-10",
@@ -8383,13 +8390,6 @@
             "order_count": 10,
             "cancelled_orders": 3,
             "kpt_p80_minutes": 4.2
-          },
-          {
-            "date": "2026-08-27",
-            "platform": "Zomato",
-            "order_count": 4,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 5.4
           },
           {
             "date": "2026-09-26",
@@ -9431,18 +9431,6 @@
       "revenue": {
         "daily": [
           {
-            "date": "2026-08-27",
-            "online": {
-              "swiggy": 523.01,
-              "zomato": 1778.15,
-              "ownly": 0.0
-            },
-            "dine_in": 0.0,
-            "total": 2301.16,
-            "online_orders": 7,
-            "dine_in_orders": 0
-          },
-          {
             "date": "2026-08-28",
             "online": {
               "swiggy": 477.0,
@@ -9877,24 +9865,24 @@
           {
             "date": "2026-10-03",
             "online": {
-              "swiggy": 7248.100000000001,
+              "swiggy": 7248.1,
               "zomato": 5822.41,
               "ownly": 0.0
             },
             "dine_in": 0.0,
-            "total": 13070.510000000002,
+            "total": 13070.51,
             "online_orders": 39,
             "dine_in_orders": 0
           },
           {
             "date": "2026-10-04",
             "online": {
-              "swiggy": 5417.050000000001,
-              "zomato": 10052.650000000001,
+              "swiggy": 5417.05,
+              "zomato": 10052.65,
               "ownly": 0.0
             },
             "dine_in": 0.0,
-            "total": 15469.700000000003,
+            "total": 15469.7,
             "online_orders": 43,
             "dine_in_orders": 0
           },
@@ -10178,11 +10166,11 @@
             "date": "2026-10-28",
             "online": {
               "swiggy": 2318.62,
-              "zomato": 3246.3799999999997,
+              "zomato": 3246.379999999999,
               "ownly": 0.0
             },
             "dine_in": 0.0,
-            "total": 5565.0,
+            "total": 5564.999999999999,
             "online_orders": 21,
             "dine_in_orders": 0
           },
@@ -10869,20 +10857,32 @@
             "total": 5855.3,
             "online_orders": 12,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-25",
+            "online": {
+              "swiggy": 5737.78,
+              "zomato": 2777.2,
+              "ownly": 356.2
+            },
+            "dine_in": 0.0,
+            "total": 8871.18,
+            "online_orders": 25,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 22152.7,
+          "online": 31023.88,
           "dine_in": 0.0,
-          "total": 22152.7,
-          "online_orders": 58,
+          "total": 31023.88,
+          "online_orders": 83,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 156802.15,
+          "online": 165673.33,
           "dine_in": 0.0,
-          "total": 156802.15,
-          "online_orders": 513,
+          "total": 165673.33,
+          "online_orders": 538,
           "dine_in_orders": 0
         }
       },
@@ -10915,6 +10915,34 @@
             "order_count": 5,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 7.4
+          },
+          {
+            "date": "2026-11-22",
+            "platform": "Swiggy",
+            "order_count": 28,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-11-29",
+            "platform": "Zomato",
+            "order_count": 8,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 8.6
+          },
+          {
+            "date": "2026-11-27",
+            "platform": "Swiggy",
+            "order_count": 29,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-11-20",
+            "platform": "Zomato",
+            "order_count": 5,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
           },
           {
             "date": "2026-12-18",
@@ -10950,34 +10978,6 @@
             "order_count": 9,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 11.4
-          },
-          {
-            "date": "2026-11-22",
-            "platform": "Swiggy",
-            "order_count": 28,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 1.0
-          },
-          {
-            "date": "2026-11-29",
-            "platform": "Zomato",
-            "order_count": 8,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 8.6
-          },
-          {
-            "date": "2026-11-27",
-            "platform": "Swiggy",
-            "order_count": 29,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 1.0
-          },
-          {
-            "date": "2026-11-20",
-            "platform": "Zomato",
-            "order_count": 5,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 1.0
           },
           {
             "date": "2026-11-08",
@@ -11834,13 +11834,6 @@
             "kpt_p80_minutes": 2.0
           },
           {
-            "date": "2026-08-27",
-            "platform": "Swiggy",
-            "order_count": 3,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 11.0
-          },
-          {
             "date": "2026-08-29",
             "platform": "Zomato",
             "order_count": 6,
@@ -12121,13 +12114,6 @@
             "kpt_p80_minutes": 0.0
           },
           {
-            "date": "2026-08-27",
-            "platform": "Zomato",
-            "order_count": 4,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 1.4
-          },
-          {
             "date": "2026-12-23",
             "platform": "Zomato",
             "order_count": 9,
@@ -12252,6 +12238,13 @@
             "order_count": 6,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 5.0
+          },
+          {
+            "date": "2026-12-25",
+            "platform": "Swiggy",
+            "order_count": 13,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 4.6
           },
           {
             "date": "2026-10-23",
@@ -12534,6 +12527,13 @@
             "kpt_p80_minutes": 20.2
           },
           {
+            "date": "2026-12-25",
+            "platform": "Zomato",
+            "order_count": 12,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 9.0
+          },
+          {
             "date": "2026-09-14",
             "platform": "Swiggy",
             "order_count": 4,
@@ -12571,18 +12571,6 @@
       "launch_date": "2026-07-03",
       "revenue": {
         "daily": [
-          {
-            "date": "2026-08-27",
-            "online": {
-              "swiggy": 1652.02,
-              "zomato": 939.7299999999999,
-              "ownly": 0.0
-            },
-            "dine_in": 0.0,
-            "total": 2591.75,
-            "online_orders": 9,
-            "dine_in_orders": 0
-          },
           {
             "date": "2026-08-28",
             "online": {
@@ -12851,13 +12839,6 @@
             "kpt_p80_minutes": 5.8
           },
           {
-            "date": "2026-08-27",
-            "platform": "Zomato",
-            "order_count": 6,
-            "cancelled_orders": 1,
-            "kpt_p80_minutes": 2.2
-          },
-          {
             "date": "2026-08-30",
             "platform": "Swiggy",
             "order_count": 8,
@@ -12891,13 +12872,6 @@
             "order_count": 9,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 6.8
-          },
-          {
-            "date": "2026-08-27",
-            "platform": "Swiggy",
-            "order_count": 4,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 7.8
           },
           {
             "date": "2026-08-28",
@@ -12964,18 +12938,6 @@
       "launch_date": "2026-07-17",
       "revenue": {
         "daily": [
-          {
-            "date": "2026-08-27",
-            "online": {
-              "swiggy": 190.0,
-              "zomato": 934.3199999999999,
-              "ownly": 0.0
-            },
-            "dine_in": 0.0,
-            "total": 1124.32,
-            "online_orders": 3,
-            "dine_in_orders": 0
-          },
           {
             "date": "2026-08-28",
             "online": {
@@ -13412,11 +13374,11 @@
             "date": "2026-10-03",
             "online": {
               "swiggy": 3281.0,
-              "zomato": 4048.8799999999997,
+              "zomato": 4048.88,
               "ownly": 0.0
             },
             "dine_in": 0.0,
-            "total": 7329.879999999999,
+            "total": 7329.88,
             "online_orders": 25,
             "dine_in_orders": 0
           },
@@ -13532,11 +13494,11 @@
             "date": "2026-10-13",
             "online": {
               "swiggy": 2025.0,
-              "zomato": 3082.14,
+              "zomato": 3082.1400000000003,
               "ownly": 0.0
             },
             "dine_in": 0.0,
-            "total": 5107.139999999999,
+            "total": 5107.14,
             "online_orders": 20,
             "dine_in_orders": 0
           },
@@ -13760,11 +13722,11 @@
             "date": "2026-11-01",
             "online": {
               "swiggy": 2443.0,
-              "zomato": 5647.46,
+              "zomato": 5647.460000000001,
               "ownly": 0.0
             },
             "dine_in": 0.0,
-            "total": 8090.46,
+            "total": 8090.460000000001,
             "online_orders": 23,
             "dine_in_orders": 0
           },
@@ -14403,32 +14365,37 @@
             "total": 2441.6800000000003,
             "online_orders": 10,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-25",
+            "online": {
+              "swiggy": 5786.830000000001,
+              "zomato": 2302.32,
+              "ownly": 251.55
+            },
+            "dine_in": 0.0,
+            "total": 8340.7,
+            "online_orders": 25,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 9809.900000000001,
+          "online": 18150.600000000002,
           "dine_in": 0.0,
-          "total": 9809.900000000001,
-          "online_orders": 37,
+          "total": 18150.600000000002,
+          "online_orders": 62,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 81364.48999999999,
+          "online": 89705.18999999999,
           "dine_in": 0.0,
-          "total": 81364.48999999999,
-          "online_orders": 268,
+          "total": 89705.18999999999,
+          "online_orders": 293,
           "dine_in_orders": 0
         }
       },
       "ops_computed": {
         "daily": [
-          {
-            "date": "2026-12-13",
-            "platform": "Swiggy",
-            "order_count": 14,
-            "cancelled_orders": 5,
-            "kpt_p80_minutes": 4.4
-          },
           {
             "date": "2026-09-16",
             "platform": "Swiggy",
@@ -14451,11 +14418,32 @@
             "kpt_p80_minutes": 1.4
           },
           {
-            "date": "2026-12-16",
+            "date": "2026-11-21",
+            "platform": "Swiggy",
+            "order_count": 10,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-10-22",
+            "platform": "Swiggy",
+            "order_count": 6,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-09-28",
             "platform": "Zomato",
-            "order_count": 4,
-            "cancelled_orders": 1,
-            "kpt_p80_minutes": 4.2
+            "order_count": 13,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 2.0
+          },
+          {
+            "date": "2026-12-13",
+            "platform": "Swiggy",
+            "order_count": 14,
+            "cancelled_orders": 5,
+            "kpt_p80_minutes": 4.4
           },
           {
             "date": "2026-10-25",
@@ -14479,25 +14467,11 @@
             "kpt_p80_minutes": 1.0
           },
           {
-            "date": "2026-11-21",
-            "platform": "Swiggy",
-            "order_count": 10,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 1.0
-          },
-          {
-            "date": "2026-10-22",
-            "platform": "Swiggy",
-            "order_count": 6,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 1.0
-          },
-          {
-            "date": "2026-09-28",
+            "date": "2026-12-16",
             "platform": "Zomato",
-            "order_count": 13,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 2.0
+            "order_count": 4,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 4.2
           },
           {
             "date": "2026-12-02",
@@ -15340,6 +15314,13 @@
             "kpt_p80_minutes": 1.0
           },
           {
+            "date": "2026-12-25",
+            "platform": "Swiggy",
+            "order_count": 18,
+            "cancelled_orders": 2,
+            "kpt_p80_minutes": 10.0
+          },
+          {
             "date": "2026-12-10",
             "platform": "Zomato",
             "order_count": 6,
@@ -15522,13 +15503,6 @@
             "kpt_p80_minutes": 1.0
           },
           {
-            "date": "2026-08-27",
-            "platform": "Swiggy",
-            "order_count": 2,
-            "cancelled_orders": 1,
-            "kpt_p80_minutes": 1.0
-          },
-          {
             "date": "2026-11-23",
             "platform": "Zomato",
             "order_count": 6,
@@ -15646,13 +15620,6 @@
             "order_count": 8,
             "cancelled_orders": 1,
             "kpt_p80_minutes": 2.6
-          },
-          {
-            "date": "2026-08-27",
-            "platform": "Zomato",
-            "order_count": 2,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 0.8
           },
           {
             "date": "2026-11-23",
@@ -15879,6 +15846,13 @@
             "kpt_p80_minutes": 1.0
           },
           {
+            "date": "2026-12-25",
+            "platform": "Zomato",
+            "order_count": 11,
+            "cancelled_orders": 3,
+            "kpt_p80_minutes": 19.0
+          },
+          {
             "date": "2026-12-07",
             "platform": "Swiggy",
             "order_count": 6,
@@ -16056,18 +16030,6 @@
       "launch_date": "2026-07-29",
       "revenue": {
         "daily": [
-          {
-            "date": "2026-08-27",
-            "online": {
-              "swiggy": 0.0,
-              "zomato": 2405.04,
-              "ownly": 0.0
-            },
-            "dine_in": 0.0,
-            "total": 2405.04,
-            "online_orders": 5,
-            "dine_in_orders": 0
-          },
           {
             "date": "2026-08-28",
             "online": {
@@ -16504,7 +16466,7 @@
             "date": "2026-10-03",
             "online": {
               "swiggy": 2913.0299999999997,
-              "zomato": 5468.77,
+              "zomato": 5468.7699999999995,
               "ownly": 0.0
             },
             "dine_in": 0.0,
@@ -16624,11 +16586,11 @@
             "date": "2026-10-13",
             "online": {
               "swiggy": 525.0,
-              "zomato": 1399.56,
+              "zomato": 1399.5600000000002,
               "ownly": 0.0
             },
             "dine_in": 0.0,
-            "total": 1924.56,
+            "total": 1924.5600000000002,
             "online_orders": 6,
             "dine_in_orders": 0
           },
@@ -17459,20 +17421,32 @@
             "total": 5948.58,
             "online_orders": 20,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-25",
+            "online": {
+              "swiggy": 4450.68,
+              "zomato": 5295.76,
+              "ownly": 382.85
+            },
+            "dine_in": 0.0,
+            "total": 10129.29,
+            "online_orders": 23,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 16062.449999999999,
+          "online": 26191.739999999998,
           "dine_in": 0.0,
-          "total": 16062.449999999999,
-          "online_orders": 50,
+          "total": 26191.739999999998,
+          "online_orders": 73,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 102047.23000000001,
+          "online": 112176.52000000002,
           "dine_in": 0.0,
-          "total": 102047.23000000001,
-          "online_orders": 309,
+          "total": 112176.52000000002,
+          "online_orders": 332,
           "dine_in_orders": 0
         }
       },
@@ -17507,20 +17481,6 @@
             "kpt_p80_minutes": null
           },
           {
-            "date": "2026-10-20",
-            "platform": "Swiggy",
-            "order_count": 2,
-            "cancelled_orders": 1,
-            "kpt_p80_minutes": 5.0
-          },
-          {
-            "date": "2026-10-29",
-            "platform": "Zomato",
-            "order_count": 4,
-            "cancelled_orders": 1,
-            "kpt_p80_minutes": 32.0
-          },
-          {
             "date": "2026-12-09",
             "platform": "Swiggy",
             "order_count": 8,
@@ -17533,6 +17493,34 @@
             "order_count": 9,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 2.8
+          },
+          {
+            "date": "2026-08-30",
+            "platform": "Zomato",
+            "order_count": 7,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 1.8
+          },
+          {
+            "date": "2026-08-28",
+            "platform": "Swiggy",
+            "order_count": 1,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 3.0
+          },
+          {
+            "date": "2026-10-20",
+            "platform": "Swiggy",
+            "order_count": 2,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 5.0
+          },
+          {
+            "date": "2026-10-29",
+            "platform": "Zomato",
+            "order_count": 4,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 32.0
           },
           {
             "date": "2026-12-22",
@@ -17554,20 +17542,6 @@
             "order_count": 13,
             "cancelled_orders": 2,
             "kpt_p80_minutes": 1.0
-          },
-          {
-            "date": "2026-08-30",
-            "platform": "Zomato",
-            "order_count": 7,
-            "cancelled_orders": 1,
-            "kpt_p80_minutes": 1.8
-          },
-          {
-            "date": "2026-08-28",
-            "platform": "Swiggy",
-            "order_count": 1,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 3.0
           },
           {
             "date": "2026-10-02",
@@ -17792,13 +17766,6 @@
             "order_count": 2,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 5.8
-          },
-          {
-            "date": "2026-08-27",
-            "platform": "Zomato",
-            "order_count": 5,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 2.6
           },
           {
             "date": "2026-08-30",
@@ -18079,6 +18046,20 @@
             "order_count": 10,
             "cancelled_orders": 1,
             "kpt_p80_minutes": 1.2
+          },
+          {
+            "date": "2026-12-25",
+            "platform": "Swiggy",
+            "order_count": 12,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 2.0
+          },
+          {
+            "date": "2026-12-25",
+            "platform": "Zomato",
+            "order_count": 11,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 2.0
           },
           {
             "date": "2026-09-14",
@@ -19133,18 +19114,6 @@
       "launch_date": "2026-07-29",
       "revenue": {
         "daily": [
-          {
-            "date": "2026-08-27",
-            "online": {
-              "swiggy": 2373.33,
-              "zomato": 3040.69,
-              "ownly": 0.0
-            },
-            "dine_in": 0.0,
-            "total": 5414.02,
-            "online_orders": 12,
-            "dine_in_orders": 0
-          },
           {
             "date": "2026-08-28",
             "online": {
@@ -20572,20 +20541,32 @@
             "total": 5590.02,
             "online_orders": 15,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-25",
+            "online": {
+              "swiggy": 3995.5800000000004,
+              "zomato": 2309.7400000000002,
+              "ownly": 651.0
+            },
+            "dine_in": 0.0,
+            "total": 6956.320000000001,
+            "online_orders": 25,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 17491.87,
+          "online": 24448.19,
           "dine_in": 0.0,
-          "total": 17491.87,
-          "online_orders": 58,
+          "total": 24448.19,
+          "online_orders": 83,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 101747.8,
+          "online": 108704.12000000001,
           "dine_in": 0.0,
-          "total": 101747.8,
-          "online_orders": 347,
+          "total": 108704.12000000001,
+          "online_orders": 372,
           "dine_in_orders": 0
         }
       },
@@ -20597,6 +20578,20 @@
             "order_count": 9,
             "cancelled_orders": 2,
             "kpt_p80_minutes": 12.8
+          },
+          {
+            "date": "2026-11-06",
+            "platform": "Zomato",
+            "order_count": 2,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 2.8
+          },
+          {
+            "date": "2026-11-24",
+            "platform": "Zomato",
+            "order_count": 4,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 7.6
           },
           {
             "date": "2026-09-24",
@@ -20613,20 +20608,6 @@
             "kpt_p80_minutes": 7.4
           },
           {
-            "date": "2026-09-05",
-            "platform": "Swiggy",
-            "order_count": 6,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 3.0
-          },
-          {
-            "date": "2026-09-19",
-            "platform": "Swiggy",
-            "order_count": 11,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 3.0
-          },
-          {
             "date": "2026-12-03",
             "platform": "Zomato",
             "order_count": 4,
@@ -20634,23 +20615,9 @@
             "kpt_p80_minutes": 1.0
           },
           {
-            "date": "2026-11-06",
-            "platform": "Zomato",
-            "order_count": 2,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 2.8
-          },
-          {
-            "date": "2026-12-01",
+            "date": "2026-09-19",
             "platform": "Swiggy",
-            "order_count": 1,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 1.0
-          },
-          {
-            "date": "2026-09-17",
-            "platform": "Zomato",
-            "order_count": 1,
+            "order_count": 11,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 3.0
           },
@@ -20676,11 +20643,25 @@
             "kpt_p80_minutes": 3.0
           },
           {
-            "date": "2026-11-24",
+            "date": "2026-09-17",
             "platform": "Zomato",
-            "order_count": 4,
+            "order_count": 1,
             "cancelled_orders": 0,
-            "kpt_p80_minutes": 7.6
+            "kpt_p80_minutes": 3.0
+          },
+          {
+            "date": "2026-09-05",
+            "platform": "Swiggy",
+            "order_count": 6,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 3.0
+          },
+          {
+            "date": "2026-12-01",
+            "platform": "Swiggy",
+            "order_count": 1,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
           },
           {
             "date": "2026-09-26",
@@ -21208,6 +21189,13 @@
             "kpt_p80_minutes": 2.8
           },
           {
+            "date": "2026-11-30",
+            "platform": "Swiggy",
+            "order_count": 10,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.4
+          },
+          {
             "date": "2026-09-29",
             "platform": "Zomato",
             "order_count": 10,
@@ -21219,13 +21207,6 @@
             "platform": "Zomato",
             "order_count": 5,
             "cancelled_orders": 1,
-            "kpt_p80_minutes": 1.4
-          },
-          {
-            "date": "2026-11-30",
-            "platform": "Swiggy",
-            "order_count": 10,
-            "cancelled_orders": 0,
             "kpt_p80_minutes": 1.4
           },
           {
@@ -21509,6 +21490,13 @@
             "kpt_p80_minutes": 4.0
           },
           {
+            "date": "2026-12-25",
+            "platform": "Zomato",
+            "order_count": 11,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 1.0
+          },
+          {
             "date": "2026-10-25",
             "platform": "Swiggy",
             "order_count": 7,
@@ -21712,18 +21700,18 @@
             "kpt_p80_minutes": 1.0
           },
           {
-            "date": "2026-09-13",
-            "platform": "Swiggy",
-            "order_count": 1,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 4.0
-          },
-          {
             "date": "2026-11-14",
             "platform": "Zomato",
             "order_count": 9,
             "cancelled_orders": 1,
             "kpt_p80_minutes": 2.0
+          },
+          {
+            "date": "2026-09-13",
+            "platform": "Swiggy",
+            "order_count": 1,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 4.0
           },
           {
             "date": "2026-10-08",
@@ -21759,6 +21747,13 @@
             "order_count": 11,
             "cancelled_orders": 1,
             "kpt_p80_minutes": 5.0
+          },
+          {
+            "date": "2026-12-25",
+            "platform": "Swiggy",
+            "order_count": 14,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 2.8
           },
           {
             "date": "2026-10-25",
@@ -21913,13 +21908,6 @@
             "order_count": 8,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 4.6
-          },
-          {
-            "date": "2026-08-27",
-            "platform": "Zomato",
-            "order_count": 7,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 8.8
           },
           {
             "date": "2026-10-28",
@@ -22251,13 +22239,6 @@
             "kpt_p80_minutes": 7.0
           },
           {
-            "date": "2026-08-27",
-            "platform": "Swiggy",
-            "order_count": 5,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 25.6
-          },
-          {
             "date": "2026-10-28",
             "platform": "Zomato",
             "order_count": 6,
@@ -22274,18 +22255,6 @@
       "launch_date": "2026-07-31",
       "revenue": {
         "daily": [
-          {
-            "date": "2026-08-27",
-            "online": {
-              "swiggy": 1022.0,
-              "zomato": 3944.0200000000004,
-              "ownly": 0.0
-            },
-            "dine_in": 0.0,
-            "total": 4966.02,
-            "online_orders": 11,
-            "dine_in_orders": 0
-          },
           {
             "date": "2026-08-28",
             "online": {
@@ -22722,11 +22691,11 @@
             "date": "2026-10-03",
             "online": {
               "swiggy": 2064.04,
-              "zomato": 5780.149999999999,
+              "zomato": 5780.15,
               "ownly": 0.0
             },
             "dine_in": 0.0,
-            "total": 7844.189999999999,
+            "total": 7844.19,
             "online_orders": 25,
             "dine_in_orders": 0
           },
@@ -23713,20 +23682,32 @@
             "total": 8123.22,
             "online_orders": 26,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-25",
+            "online": {
+              "swiggy": 2057.02,
+              "zomato": 5842.72,
+              "ownly": 0.0
+            },
+            "dine_in": 0.0,
+            "total": 7899.74,
+            "online_orders": 19,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 20752.260000000002,
+          "online": 28652.0,
           "dine_in": 0.0,
-          "total": 20752.260000000002,
-          "online_orders": 58,
+          "total": 28652.0,
+          "online_orders": 77,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 99112.78000000001,
+          "online": 107012.52000000002,
           "dine_in": 0.0,
-          "total": 99112.78000000001,
-          "online_orders": 318,
+          "total": 107012.52000000002,
+          "online_orders": 337,
           "dine_in_orders": 0
         }
       },
@@ -23740,18 +23721,25 @@
             "kpt_p80_minutes": 8.0
           },
           {
+            "date": "2026-10-25",
+            "platform": "Zomato",
+            "order_count": 7,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 8.0
+          },
+          {
+            "date": "2026-12-06",
+            "platform": "Zomato",
+            "order_count": 4,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 8.2
+          },
+          {
             "date": "2026-10-08",
             "platform": "Swiggy",
             "order_count": 11,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 7.0
-          },
-          {
-            "date": "2026-09-13",
-            "platform": "Swiggy",
-            "order_count": 3,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 2.6
           },
           {
             "date": "2026-11-13",
@@ -23761,25 +23749,11 @@
             "kpt_p80_minutes": 4.4
           },
           {
-            "date": "2026-10-25",
-            "platform": "Zomato",
-            "order_count": 7,
-            "cancelled_orders": 1,
-            "kpt_p80_minutes": 8.0
-          },
-          {
-            "date": "2026-12-07",
+            "date": "2026-09-13",
             "platform": "Swiggy",
-            "order_count": 5,
+            "order_count": 3,
             "cancelled_orders": 0,
-            "kpt_p80_minutes": 9.0
-          },
-          {
-            "date": "2026-10-07",
-            "platform": "Zomato",
-            "order_count": 15,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 3.2
+            "kpt_p80_minutes": 2.6
           },
           {
             "date": "2026-11-02",
@@ -23796,11 +23770,18 @@
             "kpt_p80_minutes": 17.0
           },
           {
-            "date": "2026-12-06",
+            "date": "2026-10-07",
             "platform": "Zomato",
-            "order_count": 4,
+            "order_count": 15,
             "cancelled_orders": 0,
-            "kpt_p80_minutes": 8.2
+            "kpt_p80_minutes": 3.2
+          },
+          {
+            "date": "2026-12-07",
+            "platform": "Swiggy",
+            "order_count": 5,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 9.0
           },
           {
             "date": "2026-09-14",
@@ -23871,6 +23852,13 @@
             "order_count": 8,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 8.6
+          },
+          {
+            "date": "2026-12-25",
+            "platform": "Swiggy",
+            "order_count": 6,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 10.0
           },
           {
             "date": "2026-10-09",
@@ -24004,6 +23992,13 @@
             "order_count": 14,
             "cancelled_orders": 3,
             "kpt_p80_minutes": 6.0
+          },
+          {
+            "date": "2026-12-25",
+            "platform": "Zomato",
+            "order_count": 15,
+            "cancelled_orders": 2,
+            "kpt_p80_minutes": 4.6
           },
           {
             "date": "2026-12-05",
@@ -24216,13 +24211,6 @@
             "kpt_p80_minutes": 15.8
           },
           {
-            "date": "2026-08-27",
-            "platform": "Swiggy",
-            "order_count": 4,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 3.8
-          },
-          {
             "date": "2026-10-29",
             "platform": "Zomato",
             "order_count": 4,
@@ -24251,18 +24239,18 @@
             "kpt_p80_minutes": 12.4
           },
           {
-            "date": "2026-09-09",
-            "platform": "Zomato",
-            "order_count": 6,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 7.0
-          },
-          {
             "date": "2026-12-10",
             "platform": "Swiggy",
             "order_count": 12,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 4.8
+          },
+          {
+            "date": "2026-09-09",
+            "platform": "Zomato",
+            "order_count": 6,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 7.0
           },
           {
             "date": "2026-11-17",
@@ -24459,13 +24447,6 @@
             "order_count": 11,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 7.0
-          },
-          {
-            "date": "2026-08-27",
-            "platform": "Zomato",
-            "order_count": 7,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 9.8
           },
           {
             "date": "2026-10-29",
@@ -24818,18 +24799,18 @@
             "kpt_p80_minutes": 3.2
           },
           {
-            "date": "2026-09-19",
-            "platform": "Swiggy",
-            "order_count": 3,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 4.8
-          },
-          {
             "date": "2026-12-04",
             "platform": "Zomato",
             "order_count": 6,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 4.0
+          },
+          {
+            "date": "2026-09-19",
+            "platform": "Swiggy",
+            "order_count": 3,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 4.8
           },
           {
             "date": "2026-12-16",
@@ -25408,18 +25389,6 @@
       "launch_date": "2026-08-01",
       "revenue": {
         "daily": [
-          {
-            "date": "2026-08-27",
-            "online": {
-              "swiggy": 771.5,
-              "zomato": 1820.2100000000003,
-              "ownly": 0.0
-            },
-            "dine_in": 0.0,
-            "total": 2591.71,
-            "online_orders": 6,
-            "dine_in_orders": 0
-          },
           {
             "date": "2026-08-28",
             "online": {
@@ -26015,13 +25984,6 @@
       "ops_computed": {
         "daily": [
           {
-            "date": "2026-09-29",
-            "platform": "Zomato",
-            "order_count": 2,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 4.6
-          },
-          {
             "date": "2026-09-17",
             "platform": "Swiggy",
             "order_count": 1,
@@ -26029,18 +25991,25 @@
             "kpt_p80_minutes": 0.0
           },
           {
-            "date": "2026-09-30",
-            "platform": "Swiggy",
-            "order_count": 3,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 4.6
-          },
-          {
             "date": "2026-09-18",
             "platform": "Zomato",
             "order_count": 2,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 4.8
+          },
+          {
+            "date": "2026-09-29",
+            "platform": "Zomato",
+            "order_count": 2,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 4.6
+          },
+          {
+            "date": "2026-09-30",
+            "platform": "Swiggy",
+            "order_count": 3,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 4.6
           },
           {
             "date": "2026-09-21",
@@ -26076,13 +26045,6 @@
             "order_count": 2,
             "cancelled_orders": 2,
             "kpt_p80_minutes": null
-          },
-          {
-            "date": "2026-08-27",
-            "platform": "Zomato",
-            "order_count": 5,
-            "cancelled_orders": 1,
-            "kpt_p80_minutes": 5.6
           },
           {
             "date": "2026-09-22",
@@ -26321,13 +26283,6 @@
             "order_count": 2,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 2.6
-          },
-          {
-            "date": "2026-08-27",
-            "platform": "Swiggy",
-            "order_count": 2,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 9.4
           },
           {
             "date": "2026-08-30",
@@ -26696,18 +26651,6 @@
       "launch_date": "2026-08-03",
       "revenue": {
         "daily": [
-          {
-            "date": "2026-08-27",
-            "online": {
-              "swiggy": 1811.01,
-              "zomato": 1380.3,
-              "ownly": 0.0
-            },
-            "dine_in": 4446.1,
-            "total": 7637.41,
-            "online_orders": 7,
-            "dine_in_orders": 18
-          },
           {
             "date": "2026-08-28",
             "online": {
@@ -28135,21 +28078,33 @@
             "total": 17335.82,
             "online_orders": 23,
             "dine_in_orders": 23
+          },
+          {
+            "date": "2026-12-25",
+            "online": {
+              "swiggy": 5819.1,
+              "zomato": 10896.8,
+              "ownly": 0.0
+            },
+            "dine_in": 10752.0,
+            "total": 27467.9,
+            "online_orders": 42,
+            "dine_in_orders": 43
           }
         ],
         "wtd": {
-          "online": 41687.899999999994,
-          "dine_in": 19889.8,
-          "total": 61577.7,
-          "online_orders": 87,
-          "dine_in_orders": 80
+          "online": 58403.799999999996,
+          "dine_in": 30641.8,
+          "total": 89045.59999999999,
+          "online_orders": 129,
+          "dine_in_orders": 123
         },
         "mtd": {
-          "online": 172547.15,
-          "dine_in": 109183.74,
-          "total": 281730.89,
-          "online_orders": 444,
-          "dine_in_orders": 435
+          "online": 189263.05,
+          "dine_in": 119935.74,
+          "total": 309198.79,
+          "online_orders": 486,
+          "dine_in_orders": 478
         }
       },
       "ops_computed": {
@@ -28183,20 +28138,6 @@
             "kpt_p80_minutes": 15.4
           },
           {
-            "date": "2026-10-18",
-            "platform": "Zomato",
-            "order_count": 8,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 1.8
-          },
-          {
-            "date": "2026-11-17",
-            "platform": "Swiggy",
-            "order_count": 4,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 2.8
-          },
-          {
             "date": "2026-12-11",
             "platform": "Zomato",
             "order_count": 9,
@@ -28209,13 +28150,6 @@
             "order_count": 7,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 11.8
-          },
-          {
-            "date": "2026-09-09",
-            "platform": "Zomato",
-            "order_count": 8,
-            "cancelled_orders": 1,
-            "kpt_p80_minutes": 0.6
           },
           {
             "date": "2026-09-10",
@@ -28246,16 +28180,30 @@
             "kpt_p80_minutes": 1.0
           },
           {
+            "date": "2026-10-18",
+            "platform": "Zomato",
+            "order_count": 8,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.8
+          },
+          {
+            "date": "2026-11-17",
+            "platform": "Swiggy",
+            "order_count": 4,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 2.8
+          },
+          {
+            "date": "2026-09-09",
+            "platform": "Zomato",
+            "order_count": 8,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 0.6
+          },
+          {
             "date": "2026-10-04",
             "platform": "Zomato",
             "order_count": 20,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 1.0
-          },
-          {
-            "date": "2026-08-27",
-            "platform": "Swiggy",
-            "order_count": 6,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 1.0
           },
@@ -28470,13 +28418,6 @@
             "kpt_p80_minutes": 4.0
           },
           {
-            "date": "2026-08-27",
-            "platform": "Zomato",
-            "order_count": 1,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 7.0
-          },
-          {
             "date": "2026-10-04",
             "platform": "Swiggy",
             "order_count": 11,
@@ -28601,6 +28542,13 @@
             "order_count": 6,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-12-25",
+            "platform": "Swiggy",
+            "order_count": 12,
+            "cancelled_orders": 3,
+            "kpt_p80_minutes": 19.0
           },
           {
             "date": "2026-10-09",
@@ -28783,6 +28731,13 @@
             "order_count": 6,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-12-25",
+            "platform": "Zomato",
+            "order_count": 33,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 6.0
           },
           {
             "date": "2026-10-06",
@@ -29831,18 +29786,6 @@
       "revenue": {
         "daily": [
           {
-            "date": "2026-08-27",
-            "online": {
-              "swiggy": 519.01,
-              "zomato": 2015.8799999999999,
-              "ownly": 0.0
-            },
-            "dine_in": 8868.0,
-            "total": 11402.89,
-            "online_orders": 8,
-            "dine_in_orders": 27
-          },
-          {
             "date": "2026-08-28",
             "online": {
               "swiggy": 5555.070000000001,
@@ -30278,7 +30221,7 @@
             "date": "2026-10-03",
             "online": {
               "swiggy": 5994.050000000001,
-              "zomato": 5306.15,
+              "zomato": 5306.150000000001,
               "ownly": 0.0
             },
             "dine_in": 10927.0,
@@ -30289,8 +30232,8 @@
           {
             "date": "2026-10-04",
             "online": {
-              "swiggy": 3822.0400000000004,
-              "zomato": 4250.570000000001,
+              "swiggy": 3822.04,
+              "zomato": 4250.57,
               "ownly": 0.0
             },
             "dine_in": 10782.0,
@@ -30398,7 +30341,7 @@
             "date": "2026-10-13",
             "online": {
               "swiggy": 1530.0,
-              "zomato": 3249.6000000000004,
+              "zomato": 3249.6,
               "ownly": 0.0
             },
             "dine_in": 4070.0,
@@ -30578,7 +30521,7 @@
             "date": "2026-10-28",
             "online": {
               "swiggy": 3114.6099999999997,
-              "zomato": 6295.349999999999,
+              "zomato": 6295.35,
               "ownly": 0.0
             },
             "dine_in": 3643.0,
@@ -31269,21 +31212,33 @@
             "total": 20650.159999999996,
             "online_orders": 39,
             "dine_in_orders": 14
+          },
+          {
+            "date": "2026-12-25",
+            "online": {
+              "swiggy": 6992.860000000001,
+              "zomato": 9240.019999999999,
+              "ownly": 640.25
+            },
+            "dine_in": 10720.1,
+            "total": 27593.229999999996,
+            "online_orders": 45,
+            "dine_in_orders": 25
           }
         ],
         "wtd": {
-          "online": 47615.96,
-          "dine_in": 20147.2,
-          "total": 67763.16,
-          "online_orders": 135,
-          "dine_in_orders": 53
+          "online": 64489.09,
+          "dine_in": 30867.300000000003,
+          "total": 95356.39,
+          "online_orders": 180,
+          "dine_in_orders": 78
         },
         "mtd": {
-          "online": 266744.13,
-          "dine_in": 143924.5,
-          "total": 410668.63,
-          "online_orders": 745,
-          "dine_in_orders": 378
+          "online": 283617.26,
+          "dine_in": 154644.6,
+          "total": 438261.86,
+          "online_orders": 790,
+          "dine_in_orders": 403
         }
       },
       "ops_computed": {
@@ -31308,34 +31263,6 @@
             "order_count": 8,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 2.0
-          },
-          {
-            "date": "2026-10-11",
-            "platform": "Zomato",
-            "order_count": 8,
-            "cancelled_orders": 1,
-            "kpt_p80_minutes": 11.0
-          },
-          {
-            "date": "2026-10-03",
-            "platform": "Swiggy",
-            "order_count": 19,
-            "cancelled_orders": 1,
-            "kpt_p80_minutes": 1.4
-          },
-          {
-            "date": "2026-09-07",
-            "platform": "Swiggy",
-            "order_count": 8,
-            "cancelled_orders": 1,
-            "kpt_p80_minutes": 0.6
-          },
-          {
-            "date": "2026-11-18",
-            "platform": "Zomato",
-            "order_count": 10,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 4.0
           },
           {
             "date": "2026-09-04",
@@ -31364,6 +31291,34 @@
             "order_count": 11,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 9.0
+          },
+          {
+            "date": "2026-10-11",
+            "platform": "Zomato",
+            "order_count": 8,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 11.0
+          },
+          {
+            "date": "2026-10-03",
+            "platform": "Swiggy",
+            "order_count": 19,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 1.4
+          },
+          {
+            "date": "2026-09-07",
+            "platform": "Swiggy",
+            "order_count": 8,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 0.6
+          },
+          {
+            "date": "2026-11-18",
+            "platform": "Zomato",
+            "order_count": 10,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 4.0
           },
           {
             "date": "2026-12-08",
@@ -32297,13 +32252,6 @@
             "kpt_p80_minutes": 2.8
           },
           {
-            "date": "2026-08-27",
-            "platform": "Swiggy",
-            "order_count": 2,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 0.8
-          },
-          {
             "date": "2026-09-26",
             "platform": "Swiggy",
             "order_count": 9,
@@ -32500,6 +32448,13 @@
             "kpt_p80_minutes": 2.0
           },
           {
+            "date": "2026-12-25",
+            "platform": "Swiggy",
+            "order_count": 20,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 4.0
+          },
+          {
             "date": "2026-10-10",
             "platform": "Swiggy",
             "order_count": 15,
@@ -32680,6 +32635,13 @@
             "order_count": 4,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 4.2
+          },
+          {
+            "date": "2026-12-25",
+            "platform": "Zomato",
+            "order_count": 23,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 4.0
           },
           {
             "date": "2026-10-10",
@@ -32890,13 +32852,6 @@
             "order_count": 8,
             "cancelled_orders": 2,
             "kpt_p80_minutes": 6.2
-          },
-          {
-            "date": "2026-08-27",
-            "platform": "Zomato",
-            "order_count": 6,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 9.6
           },
           {
             "date": "2026-09-26",
@@ -34321,20 +34276,32 @@
             "total": 15267.420000000002,
             "online_orders": 29,
             "dine_in_orders": 0
+          },
+          {
+            "date": "2026-12-25",
+            "online": {
+              "swiggy": 6116.98,
+              "zomato": 13767.189999999999,
+              "ownly": 0.0
+            },
+            "dine_in": 0.0,
+            "total": 19884.17,
+            "online_orders": 53,
+            "dine_in_orders": 0
           }
         ],
         "wtd": {
-          "online": 31493.700000000004,
+          "online": 51377.87,
           "dine_in": 0.0,
-          "total": 31493.700000000004,
-          "online_orders": 88,
+          "total": 51377.87,
+          "online_orders": 141,
           "dine_in_orders": 0
         },
         "mtd": {
-          "online": 145650.26,
+          "online": 165534.43,
           "dine_in": 0.0,
-          "total": 145650.26,
-          "online_orders": 497,
+          "total": 165534.43,
+          "online_orders": 550,
           "dine_in_orders": 0
         }
       },
@@ -34353,34 +34320,6 @@
             "order_count": 3,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 1.0
-          },
-          {
-            "date": "2026-09-15",
-            "platform": "Zomato",
-            "order_count": 1,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 0.0
-          },
-          {
-            "date": "2026-10-08",
-            "platform": "Swiggy",
-            "order_count": 4,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 0.4
-          },
-          {
-            "date": "2026-10-24",
-            "platform": "Zomato",
-            "order_count": 8,
-            "cancelled_orders": 1,
-            "kpt_p80_minutes": 1.0
-          },
-          {
-            "date": "2026-11-02",
-            "platform": "Swiggy",
-            "order_count": 6,
-            "cancelled_orders": 1,
-            "kpt_p80_minutes": 7.4
           },
           {
             "date": "2026-11-14",
@@ -34409,6 +34348,34 @@
             "order_count": 2,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 0.0
+          },
+          {
+            "date": "2026-09-15",
+            "platform": "Zomato",
+            "order_count": 1,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 0.0
+          },
+          {
+            "date": "2026-10-08",
+            "platform": "Swiggy",
+            "order_count": 4,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 0.4
+          },
+          {
+            "date": "2026-10-24",
+            "platform": "Zomato",
+            "order_count": 8,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 1.0
+          },
+          {
+            "date": "2026-11-02",
+            "platform": "Swiggy",
+            "order_count": 6,
+            "cancelled_orders": 1,
+            "kpt_p80_minutes": 7.4
           },
           {
             "date": "2026-10-31",
@@ -34481,6 +34448,13 @@
             "kpt_p80_minutes": 5.2
           },
           {
+            "date": "2026-12-25",
+            "platform": "Swiggy",
+            "order_count": 18,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 4.6
+          },
+          {
             "date": "2026-09-14",
             "platform": "Zomato",
             "order_count": 1,
@@ -34535,6 +34509,13 @@
             "order_count": 1,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 0.0
+          },
+          {
+            "date": "2026-12-25",
+            "platform": "Zomato",
+            "order_count": 35,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 4.2
           },
           {
             "date": "2026-10-23",
@@ -35729,18 +35710,6 @@
       "launch_date": "2026-08-20",
       "revenue": {
         "daily": [
-          {
-            "date": "2026-08-27",
-            "online": {
-              "swiggy": 3401.0,
-              "zomato": 409.0,
-              "ownly": 0.0
-            },
-            "dine_in": 0.0,
-            "total": 3810.0,
-            "online_orders": 8,
-            "dine_in_orders": 0
-          },
           {
             "date": "2026-08-28",
             "online": {
@@ -37168,21 +37137,33 @@
             "total": 5907.57,
             "online_orders": 0,
             "dine_in_orders": 23
+          },
+          {
+            "date": "2026-12-25",
+            "online": {
+              "swiggy": 0.0,
+              "zomato": 0.0,
+              "ownly": 0.0
+            },
+            "dine_in": 14184.42,
+            "total": 14184.42,
+            "online_orders": 0,
+            "dine_in_orders": 83
           }
         ],
         "wtd": {
           "online": 0.0,
-          "dine_in": 32372.93,
-          "total": 32372.93,
+          "dine_in": 46557.35,
+          "total": 46557.35,
           "online_orders": 0,
-          "dine_in_orders": 113
+          "dine_in_orders": 196
         },
         "mtd": {
           "online": 0.0,
-          "dine_in": 210011.58000000002,
-          "total": 210011.58000000002,
+          "dine_in": 224196.00000000003,
+          "total": 224196.00000000003,
           "online_orders": 0,
-          "dine_in_orders": 882
+          "dine_in_orders": 965
         }
       },
       "ops_computed": {
@@ -37202,13 +37183,6 @@
             "kpt_p80_minutes": 8.4
           },
           {
-            "date": "2026-09-21",
-            "platform": "Zomato",
-            "order_count": 1,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 1.0
-          },
-          {
             "date": "2026-09-03",
             "platform": "Zomato",
             "order_count": 2,
@@ -37221,6 +37195,13 @@
             "order_count": 3,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 10.6
+          },
+          {
+            "date": "2026-09-21",
+            "platform": "Zomato",
+            "order_count": 1,
+            "cancelled_orders": 0,
+            "kpt_p80_minutes": 1.0
           },
           {
             "date": "2026-09-30",
@@ -37580,13 +37561,6 @@
             "kpt_p80_minutes": 2.6
           },
           {
-            "date": "2026-08-27",
-            "platform": "Zomato",
-            "order_count": 2,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 1.0
-          },
-          {
             "date": "2026-09-08",
             "platform": "Swiggy",
             "order_count": 2,
@@ -37669,17 +37643,10 @@
             "order_count": 2,
             "cancelled_orders": 0,
             "kpt_p80_minutes": 1.0
-          },
-          {
-            "date": "2026-08-27",
-            "platform": "Swiggy",
-            "order_count": 6,
-            "cancelled_orders": 0,
-            "kpt_p80_minutes": 4.0
           }
         ]
       }
     }
   ],
-  "generated_at_ist": "2026-12-25T04:45:28.519128+05:30"
+  "generated_at_ist": "2026-12-26T04:42:29.204118+05:30"
 }
